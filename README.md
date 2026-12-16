@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-35d6f5">
+  <img alt="Version 0.3.0" src="https://img.shields.io/badge/version-0.3.0-35d6f5">
   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-35d6f5">
   <img alt="Electron 45" src="https://img.shields.io/badge/Electron-45-35d6f5">
   <img alt="Free to use, all rights reserved" src="https://img.shields.io/badge/licence-free%20to%20use-35d6f5">
@@ -16,13 +16,17 @@
 
 <p align="center"><i>Bat signal emblem, Signal theme</i></p>
 
-![Computer with the arc reactor emblem and the red Blood theme](docs/screenshots/reactor-blood.png)
+![Computer with the arc reactor emblem, the red Blood theme and the Grid background](docs/screenshots/reactor-blood.png)
 
-<p align="center"><i>Arc reactor emblem, Blood theme</i></p>
+<p align="center"><i>Arc reactor emblem, Blood theme, Grid background</i></p>
 
 ![Computer with the Fawx emblem, the green Neo theme and the Rain background](docs/screenshots/fawx-neo.png)
 
 <p align="center"><i>Fawx emblem, Neo theme, Rain background</i></p>
+
+![Computer with the DNA emblem, the purple Void theme and the Honeycomb background](docs/screenshots/dna-void.png)
+
+<p align="center"><i>DNA emblem, Void theme, Honeycomb background</i></p>
 
 Everything in the pictures is made-up sample data.
 
@@ -77,7 +81,7 @@ Every screen chooses its own look from the **Look** button:
 
 | Setting | Choices |
 |---|---|
-| Theme | Signal (blue), Blood (red), Neo (green), each with an optional accent colour of your own |
+| Theme | Signal (blue), Blood (red), Neo (green), Void (purple), each with an optional accent colour of your own |
 | Emblem | Bat signal, Arc reactor, DNA, Fawx, or your own picture |
 | Background | Network, Rain, Grid, Honeycomb, Plain |
 | Motion | Calm, Full, None |
@@ -88,13 +92,13 @@ With motion on, the emblem moves by itself: the bat's wings ripple and a shock r
 
 Windows 11, 64-bit (Windows 10 should work but has not been tried).
 
-1. Download `Computer-Setup-0.2.0.exe` from the [latest release](https://github.com/offport/Computer/releases/latest).
+1. Download `Computer-Setup-0.3.0.exe` from the [latest release](https://github.com/offport/Computer/releases/latest).
 2. Run it. You can choose where it installs; no administrator rights are needed.
 
 The installer is not code-signed, so Windows SmartScreen shows "Windows protected your PC" the first time. Click **More info**, then **Run anyway**. Each release lists the file's SHA-256, so you can check the download first:
 
 ```
-Get-FileHash .\Computer-Setup-0.2.0.exe
+Get-FileHash .\Computer-Setup-0.3.0.exe
 ```
 
 Your layout and settings live in `%APPDATA%\Computer`. Installing a newer version over an older one keeps them, and uninstalling the app does not remove them.
