@@ -20,6 +20,10 @@
 
 <p align="center"><i>Arc reactor emblem, Blood theme</i></p>
 
+![Computer with the Fawx emblem, the green Neo theme and the Rain background](docs/screenshots/fawx-neo.png)
+
+<p align="center"><i>Fawx emblem, Neo theme, Rain background</i></p>
+
 Everything in the pictures is made-up sample data.
 
 ## Contents
